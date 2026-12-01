@@ -1,0 +1,33 @@
+<%-- Fragmento común: <head> y barra superior. Se incluye al inicio de cada página.
+     Antes de incluirlo, cada página define la variable "titulo" con <c:set>. --%>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FFFAF5">
+    <title>${titulo} · Recetas con Fruta</title>
+    <!-- Tipografía Nunito e íconos Material Symbols (Google Fonts) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400..700,0..1,0&display=swap">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/estilos.css">
+</head>
+<body>
+<header class="top-app-bar">
+    <div class="barra">
+        <a href="${pageContext.request.contextPath}/" class="marca">
+            <%-- Imagen FIJA: el logo es el mismo en todas las páginas --%>
+            <img class="logo" src="${pageContext.request.contextPath}/img/logo.svg" alt="" width="44" height="44">
+            Recetas con Fruta
+        </a>
+        <c:if test="${not empty sessionScope.nombreUsuario}">
+            <span class="saludo">
+                <span class="material-symbols-rounded">person</span>
+                <c:out value="${sessionScope.nombreUsuario}"/>
+            </span>
+        </c:if>
+    </div>
+</header>
+<main class="contenido">

@@ -1,0 +1,10 @@
+<%-- Fragmento común: cierra las etiquetas abiertas en cabecera.jspf --%>
+</main>
+<%-- Requisito 9 (Audio): sonidos que reproduce js/app.js --%>
+<audio id="sonidoExito" src="${pageContext.request.contextPath}/audio/exito.wav" preload="auto"></audio>
+<audio id="sonidoError" src="${pageContext.request.contextPath}/audio/error.wav" preload="auto"></audio>
+<audio id="sonidoClic" src="${pageContext.request.contextPath}/audio/clic.wav" preload="auto"></audio>
+<script src="${pageContext.request.contextPath}/js/app.js"></script>
+<footer class="pie">Recetas con Fruta · Proyecto de Programación Orientada a Objetos</footer>
+</body>
+</html>

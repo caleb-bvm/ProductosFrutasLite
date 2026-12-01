@@ -1,0 +1,11 @@
+<%-- Campo opcional: precio de 1 kg de fruta. Se usa en los dos formularios del paso 2.
+     Es type="text" (no "number") para que el servidor valide el punto decimal. --%>
+<div class="campo">
+    <label for="precio">Precio de la fruta por kg (opcional)</label>
+    <div class="caja">
+        <span class="sufijo">$</span>
+        <input type="text" id="precio" name="precio" inputmode="decimal" autocomplete="off"
+               value="<c:out value='${param.precio}'/>" placeholder="Ej: 2.50">
+    </div>
+    <span class="ayuda">Usa punto para los decimales. Si lo escribes, calculamos cuánto cuesta la fruta.</span>
+</div>
